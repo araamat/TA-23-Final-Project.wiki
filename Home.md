@@ -35,7 +35,7 @@ Nice-to-have:
 * Teavitused uuendustest ja uutest ülevaadetest.
 
 ## Variant B
-** Luua leht, kus GTFS importimisel on kergelt võimalik leida konkreetse liini kohta kõikide txt failides olevad kirjed selle liini kohta**
+** Luua leht, kus GTFS importimisel on kergelt võimalik leida konkreetse liini kohta kõikide txt failides olevad kirjed selle liini kohta **
 
 **Miks see idee?** Täna kasutame selleks excelit, kus kopeerime erinevate .txt failide sisu ja "text to Columnsi abil lööme read laiali ja siis hakkame õiged asju välja sorteerima.
 
