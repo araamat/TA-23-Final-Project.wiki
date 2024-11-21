@@ -5,6 +5,7 @@ Andrus Raamatu TA-23-Final-Project wiki!
 ## Variant A
 
 **Luua rakendus, kus lapsevanemavad saavad leida ja luua uusi kohti, kust saab mugavalt vahetada lapse mähet (nt. olemas mähkimislaud jne).**
+
 **Miks see idee sündis?** Sain hiljuti uuesti lapsevanemaks ja on vaja regulaarselt sõita Kuressaare-Võru vahet.
 
 Luua rakendus, kus lapsevanemavad saavad näha ja lisada kohti kaardile, kus saab mugavalt vahetada lapse mähet (nt. olemas mähkimislaud jne).
@@ -35,7 +36,9 @@ Nice-to-have:
 
 ## Variant B
 ** Luua leht, kus GTFS importimisel on kergelt võimalik leida konkreetse liini kohta kõikide txt failides olevad kirjed selle liini kohta**
+
 **Miks see idee?** Täna kasutame selleks excelit, kus kopeerime erinevate .txt failide sisu ja "text to Columnsi abil lööme read laiali ja siis hakkame õiged asju välja sorteerima.
+
 **Põhifunktsioonid:**
 
 1.Andmete importimine:
