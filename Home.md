@@ -1,6 +1,6 @@
 **Andrus Raamatu TA-23-Final-Project wiki!**
 
-15/11/2024 Githubi projekti loomine.
+* 15/11/2024 Githubi projekti loomine.
 
 **Võimalikud lõputöö teemad**:
 
