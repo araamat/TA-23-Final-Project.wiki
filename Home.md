@@ -52,3 +52,5 @@ Nice-to-have:
 3. Andmete kuvamine ja filtreerimine:
 
 * Kasutajaliides, mis võimaldab valida konkreetse liini (route_id) ja kuvada kõik sellega seotud kirjed erinevates .txt failides.
+![image](https://github.com/user-attachments/assets/e947ff20-c114-4a87-94db-49f11ef9231c)
+
