@@ -4,6 +4,8 @@ Andrus Raamatu TA-23-Final-Project wiki!
 
 ## Variant A
 
+**Miks see idee sündis?** Sain hiljuti uuesti lapsevanemaks ja on vaja regulaarselt sõita Kuressaare-Võru vahet.
+
 **Luua rakendus, kus lapsevanemavad saavad leida ja luua uusi kohti, kust saab mugavalt vahetada lapse mähet (nt. olemas mähkimislaud jne).**
 
 Luua rakendus, kus lapsevanemavad saavad näha ja lisada kohti kaardile, kus saab mugavalt vahetada lapse mähet (nt. olemas mähkimislaud jne).
