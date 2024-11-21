@@ -4,9 +4,8 @@ Andrus Raamatu TA-23-Final-Project wiki!
 
 ## Variant A
 
-**Miks see idee sündis?** Sain hiljuti uuesti lapsevanemaks ja on vaja regulaarselt sõita Kuressaare-Võru vahet.
-
 **Luua rakendus, kus lapsevanemavad saavad leida ja luua uusi kohti, kust saab mugavalt vahetada lapse mähet (nt. olemas mähkimislaud jne).**
+**Miks see idee sündis?** Sain hiljuti uuesti lapsevanemaks ja on vaja regulaarselt sõita Kuressaare-Võru vahet.
 
 Luua rakendus, kus lapsevanemavad saavad näha ja lisada kohti kaardile, kus saab mugavalt vahetada lapse mähet (nt. olemas mähkimislaud jne).
 See on suurepärane idee! Selline rakendus võib olla väga kasulik lapsevanematele, et leida mugavad ja sobilikud kohad, kus vahetada lapse mähet. Siin on mõned sammud ja funktsioonid, mida kaaluda rakenduse loomisel:
@@ -34,3 +33,18 @@ Nice-to-have:
 * Teavitused, kui kasutaja on lähedal heakskiidetud mähkimiskohale.
 * Teavitused uuendustest ja uutest ülevaadetest.
 
+## Variant B
+** Luua leht, kus GTFS importimisel on kergelt võimalik leida konkreetse liini kohta kõikide txt failides olevad kirjed selle liini kohta**
+**Miks see idee?** Täna kasutame selleks excelit, kus kopeerime erinevate .txt failide sisu ja "text to Columnsi abil lööme read laiali ja siis hakkame õiged asju välja sorteerima.
+**Põhifunktsioonid:**
+
+1.Andmete importimine:
+* Võimalus laadida üles GTFS zip-fail, mis sisaldab kõiki vajalikud .txt faile (nt. routes.txt, trips.txt, stops.txt, stop_times.txt jne).
+
+2. Andmete töötlemine ja säilitamine:
+
+* Laaditud andmete töötlemine ja salvestamine andmebaasi.
+
+3. Andmete kuvamine ja filtreerimine:
+
+* Kasutajaliides, mis võimaldab valida konkreetse liini (route_id) ja kuvada kõik sellega seotud kirjed erinevates .txt failides.
