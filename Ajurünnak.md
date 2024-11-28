@@ -15,7 +15,7 @@
 
 1. Teooria
 * Mis on GTFS?
-* GTFS väljade seletus ja ära märkimine, mis väljad on vajalikud!
+* GTFS väljade seletus ja ära märkimine (Eesti põhjal) ning ära märkida juurde väljad, mis on standardi põhjal kohustuslikud, valikulised või mittestandartsed (viimane siis Eesti näitel)?
 
 2. Andmebaasi loomine MySQL ja seoste loomine erinevate .txt failide vahel.
 
