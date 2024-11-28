@@ -9,6 +9,7 @@
 * link juurde, kust saab Euroopa riikide erinevaid GTFS?
 * Töös peaks lahti olema seletatud GTFS väljade tähendused.
 * **Äkki siduda siia ka "Alert" teenus ehk pm võimalus mingile konkreetsele liini väljale teksti lisamine stiilis "Teetööd", "Buss hilineb"**
+* lest_x,lest_y konverter juurde, et lisaks need väärtused stops.txt-sse
 
 ***
 
