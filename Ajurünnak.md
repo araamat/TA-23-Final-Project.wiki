@@ -1,4 +1,6 @@
-## 28/11/2024
+## Ideedd (võib alati täiendada)
+
+### 28/11/2024
 * Erinevad otsingud (liini number,vedaja järgi, ÜTK, piirkond).
 * Konverdib välja sinu otsingu tulemustele vastava read gtfs-s, eemaldades sind mitte huvitavad read konkreetses GTFS-s.
 * Võiks saada selle tulemusena laadida alla GTFS-i, kus on sinu piirkonna info näiteks.
@@ -8,6 +10,4 @@
 * link juurde, kust saab Euroopa riikide erinevaid GTFS?
 * Töös peaks lahti olema seletatud GTFS väljade tähendused.
 
-***
 
-Tuleks grupeerida - millega tegelema hakata reaalselt ja siis jooksvalt lisada keerukamaid komponente juurde?
