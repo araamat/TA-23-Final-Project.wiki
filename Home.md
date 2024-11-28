@@ -57,3 +57,6 @@ Nice-to-have:
 
 ![image](https://github.com/user-attachments/assets/e947ff20-c114-4a87-94db-49f11ef9231c)
 
+## Otsus 28/11/2024
+
+Edasi minna variant B-ga ehk lihtsustada enda tööd ja GTFS-st arusaamist.
