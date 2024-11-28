@@ -1,4 +1,4 @@
-## Ideed (võib alati täiendada)
+## Mida võiks loodav rakendus võimaldada?
 
 * Erinevad otsingud (liini number,vedaja järgi, ÜTK, piirkond).
 * Konverdib välja sinu otsingu tulemustele vastava read gtfs-s, eemaldades sind mitte huvitavad read konkreetses GTFS-s.
@@ -18,5 +18,7 @@
 1.2. GTFS väljade seletus ja ära märkimine, mis väljad on vajalikud!
 
 2. Andmebaasi loomine MySQL ja seoste loomine erinevate .txt failide vahel.
+
+3. Mõelda tööle hea pealkiri?
 
 
