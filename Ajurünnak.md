@@ -5,6 +5,8 @@
 * Andmebaasi salvestab GTFSe lingilt https://www.peatus.ee/gtfs (seda on vaja analüütikutel).
 * Võimalik valida erinevate kuupäevade gtfs aluseks.
 * Kohustulikud väljad on need, mis on Google alustel kohustuslikud - teised nice to have, et saaks ka teiste riikide GTFS analüüsida ehk IMPORDI võimalus peab ka olema, kust saab vajadusel ka Euroopa Liidu GTFS analüüsida.
-- link juurde, kust saab Euroopa riikide erinevaid GTFS?
+* link juurde, kust saab Euroopa riikide erinevaid GTFS?
 * Töös peaks lahti olema seletatud GTFS väljade tähendused.
+
+***
 
