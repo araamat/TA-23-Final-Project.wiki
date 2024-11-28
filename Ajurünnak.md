@@ -9,5 +9,14 @@
 * link juurde, kust saab Euroopa riikide erinevaid GTFS?
 * Töös peaks lahti olema seletatud GTFS väljade tähendused.
 
+***
+
+## Millest alustada?
+
+1. Teooria
+1.1. Mis on GTFS?
+1.2. GTFS väljade seletus ja ära märkimine, mis väljad on vajalikud!
+
+2. Andmebaasi loomine MySQL ja seoste loomine erinevate .txt failide vahel.
 
 
