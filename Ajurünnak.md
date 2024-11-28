@@ -1,5 +1,4 @@
-## Ideedd (võib alati täiendada)
-
+## Ideed (võib alati täiendada)
 ### 28/11/2024
 * Erinevad otsingud (liini number,vedaja järgi, ÜTK, piirkond).
 * Konverdib välja sinu otsingu tulemustele vastava read gtfs-s, eemaldades sind mitte huvitavad read konkreetses GTFS-s.
