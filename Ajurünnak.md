@@ -10,3 +10,4 @@
 
 ***
 
+Tuleks grupeerida - millega tegelema hakata reaalselt ja siis jooksvalt lisada keerukamaid komponente juurde?
