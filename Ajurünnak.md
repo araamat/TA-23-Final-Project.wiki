@@ -8,6 +8,7 @@
 * Kohustulikud väljad on need, mis on Google alustel kohustuslikud - teised nice to have, et saaks ka teiste riikide GTFS analüüsida ehk IMPORDI võimalus peab ka olema, kust saab vajadusel ka Euroopa Liidu GTFS analüüsida.
 * link juurde, kust saab Euroopa riikide erinevaid GTFS?
 * Töös peaks lahti olema seletatud GTFS väljade tähendused.
+* **Äkki siduda siia ka "Alert" teenus ehk pm võimalus mingile konkreetsele liini väljale teksti lisamine stiilis "Teetööd", "Buss hilineb" **
 
 ***
 
