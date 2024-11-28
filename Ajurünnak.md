@@ -10,3 +10,4 @@
 * Töös peaks lahti olema seletatud GTFS väljade tähendused.
 
 
+
